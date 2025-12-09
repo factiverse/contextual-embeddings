@@ -13,7 +13,7 @@ name = "contextual_embeddings"
 version = "0.0.1"
 description = "This is the package used to model contextualized embeddings."
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.10"
 dependencies = [
     "accelerate>=1.7.0",
     "configue>=5.0.0",
